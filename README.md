@@ -2,6 +2,8 @@
 
 ## 介绍
 
+（由于精力问题暂时暂停继续施工）
+
 受 [Refold 学习外语](https://zhuanlan.zhihu.com/p/671671625) 启发开发的本地优先英语学习软件。
 面向 Refold 的 2A - 2B 阶段，通过观看感兴趣的视频，然后鼠标划词字幕弹出词典制闪卡，接着利用 [FSRS](https://github.com/open-spaced-repetition) 间隔重复算法对卡片进行排程定期复习，后续考虑加入阅读文字材料的功能。
 
@@ -12,7 +14,7 @@
 ## 技术栈
 
 - 客户端：Electron + Angular + TypeScript + SQLite
-- 服务端：MySQL + Go + Redis
+- 服务端：MySQL + Go + Redis（未来打算重构围绕 Cloudflare 设施的方案，让每个用户能自己白嫖自己搭建服务器）
 
 ## 文档
 
